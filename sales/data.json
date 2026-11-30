@@ -1,51 +1,57 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T08:15:50+00:00",
+  "generated_at": "2026-11-30T09:15:33+00:00",
   "refresh_minutes": 60,
   "stale_after_minutes": 150,
   "sources": {
     "stripe": {
       "status": "ok",
-      "attempted_at": "2026-11-30T08:15:50+00:00",
-      "last_success_at": "2026-11-30T08:15:50+00:00",
+      "attempted_at": "2026-11-30T09:15:33+00:00",
+      "last_success_at": "2026-11-30T09:15:33+00:00",
       "data": {
         "paying_customers": 1,
         "paying_subscriptions": 1,
-        "seats": 3,
+        "seats": 4,
         "mrr": {
-          "GBP": 37.5
+          "GBP": 50.0
         },
         "arr": {
-          "GBP": 450.0
+          "GBP": 600.0
         },
         "arr_basis": "MRR × 12",
         "paid_invoices": {
-          "amounts": {},
-          "count": 0,
+          "amounts": {
+            "GBP": 116.77
+          },
+          "count": 1,
           "from": "2026-11-01T00:00:00+00:00",
-          "to": "2026-11-30T08:15:50+00:00",
+          "to": "2026-11-30T09:15:33+00:00",
           "out_of_band_excluded": 0,
           "unsupported": 0,
           "basis": "Positive paid invoices, excluding tests and internal activity"
         },
-        "cash_collected": {},
+        "cash_collected": {
+          "GBP": 116.77
+        },
         "refunds": {},
-        "net_proceeds": {},
+        "net_proceeds": {
+          "GBP": 113.3
+        },
         "ledger_counts": {
-          "payments": 0,
+          "payments": 1,
           "refunds": 0,
           "internal_or_test_excluded": 0,
           "other_entries_excluded": 0
         },
         "ledger_from": "2026-11-01T00:00:00+00:00",
-        "ledger_to": "2026-11-30T08:15:50+00:00",
+        "ledger_to": "2026-11-30T09:15:33+00:00",
         "cash_coverage": "Posted payment and refund entries this month, in Stripe balance currencies. Net deducts fees on those entries. Payouts, disputes, adjustments and other fees are excluded. These figures are not bank receipts."
       }
     },
     "therapyapp": {
       "status": "ok",
-      "attempted_at": "2026-11-30T08:15:50+00:00",
-      "last_success_at": "2026-11-30T08:15:50+00:00",
+      "attempted_at": "2026-11-30T09:15:33+00:00",
+      "last_success_at": "2026-11-30T09:15:33+00:00",
       "data": {
         "mrr": {
           "value": 0.0,
@@ -73,7 +79,7 @@
           "period": "P28D"
         },
         "active_users": {
-          "value": 490,
+          "value": 489,
           "unit": "#",
           "period": "P28D"
         },
@@ -89,8 +95,8 @@
     },
     "benetalk": {
       "status": "ok",
-      "attempted_at": "2026-11-30T08:15:50+00:00",
-      "last_success_at": "2026-11-30T08:15:50+00:00",
+      "attempted_at": "2026-11-30T09:15:33+00:00",
+      "last_success_at": "2026-11-30T09:15:33+00:00",
       "data": {
         "mrr": {
           "value": 406.12,
@@ -134,13 +140,13 @@
     },
     "campaigns": {
       "status": "ok",
-      "attempted_at": "2026-11-30T08:15:50+00:00",
-      "last_success_at": "2026-11-30T08:15:50+00:00",
+      "attempted_at": "2026-11-30T09:15:33+00:00",
+      "last_success_at": "2026-11-30T09:15:33+00:00",
       "data": {
         "weeks": [
           {
             "week": "2026-W49",
-            "as_of": "2026-11-30T08:15:54Z",
+            "as_of": "2026-11-30T09:15:38Z",
             "counts": {
               "contacts_started": {
                 "value": 0,
@@ -148,12 +154,12 @@
                 "bound": "lower"
               },
               "sends": {
-                "value": 111,
+                "value": 114,
                 "coverage": "lower_bound",
                 "bound": "lower"
               },
               "delivered": {
-                "value": 111,
+                "value": 114,
                 "coverage": "partial",
                 "bound": "none"
               },
@@ -229,7 +235,7 @@
           },
           {
             "week": "2026-W48",
-            "as_of": "2026-11-30T08:16:29Z",
+            "as_of": "2026-11-30T09:15:59Z",
             "counts": {
               "contacts_started": {
                 "value": 186,
@@ -317,7 +323,7 @@
             "coverage": "partial"
           }
         ],
-        "sourced_prospects_total": 6580,
+        "sourced_prospects_total": 6585,
         "sourced_basis": "Prospect records retained in the sales engine, all time. Not replies or qualified opportunities.",
         "delivery_basis": "Delivered is the engine estimate of sends minus recorded bounces, not proof of inbox receipt.",
         "conversion_basis": "Unconnected booking, signup or payment attribution stays unknown. Existing paying customers are not campaign wins."
@@ -325,8 +331,8 @@
     },
     "allowance": {
       "status": "ok",
-      "attempted_at": "2026-11-30T08:15:50+00:00",
-      "last_success_at": "2026-11-30T08:15:50+00:00",
+      "attempted_at": "2026-11-30T09:15:33+00:00",
+      "last_success_at": "2026-11-30T09:15:33+00:00",
       "data": {
         "remaining_points": null,
         "used_percent": null,
@@ -334,8 +340,8 @@
         "state": "unknown",
         "reading_at": null,
         "reset_at": null,
-        "readout_at": "2026-11-30T08:00:35+00:00",
-        "active_reservations": 1,
+        "readout_at": "2026-11-30T08:55:30+00:00",
+        "active_reservations": 2,
         "basis": "Weekly native research allowance. Reservations and worker limit are not completed work."
       }
     }
