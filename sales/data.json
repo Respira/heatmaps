@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T15:15:16+00:00",
+  "generated_at": "2026-12-14T16:15:37+00:00",
   "refresh_minutes": 60,
   "stale_after_minutes": 150,
   "sources": {
     "stripe": {
       "status": "ok",
-      "attempted_at": "2026-12-14T15:15:16+00:00",
-      "last_success_at": "2026-12-14T15:15:16+00:00",
+      "attempted_at": "2026-12-14T16:15:37+00:00",
+      "last_success_at": "2026-12-14T16:15:37+00:00",
       "data": {
         "paying_customers": 1,
         "paying_subscriptions": 1,
@@ -23,7 +23,7 @@
           "amounts": {},
           "count": 0,
           "from": "2026-12-01T00:00:00+00:00",
-          "to": "2026-12-14T15:15:16+00:00",
+          "to": "2026-12-14T16:15:37+00:00",
           "out_of_band_excluded": 0,
           "unsupported": 0,
           "basis": "Positive paid invoices, excluding tests and internal activity"
@@ -38,14 +38,14 @@
           "other_entries_excluded": 1
         },
         "ledger_from": "2026-12-01T00:00:00+00:00",
-        "ledger_to": "2026-12-14T15:15:16+00:00",
+        "ledger_to": "2026-12-14T16:15:37+00:00",
         "cash_coverage": "Posted payment and refund entries this month, in Stripe balance currencies. Net deducts fees on those entries. Payouts, disputes, adjustments and other fees are excluded. These figures are not bank receipts."
       }
     },
     "therapyapp": {
       "status": "ok",
-      "attempted_at": "2026-12-14T15:15:16+00:00",
-      "last_success_at": "2026-12-14T15:15:16+00:00",
+      "attempted_at": "2026-12-14T16:15:37+00:00",
+      "last_success_at": "2026-12-14T16:15:37+00:00",
       "data": {
         "mrr": {
           "value": 0.0,
@@ -89,21 +89,21 @@
     },
     "benetalk": {
       "status": "ok",
-      "attempted_at": "2026-12-14T15:15:16+00:00",
-      "last_success_at": "2026-12-14T15:15:16+00:00",
+      "attempted_at": "2026-12-14T16:15:37+00:00",
+      "last_success_at": "2026-12-14T16:15:37+00:00",
       "data": {
         "mrr": {
-          "value": 370.7183,
+          "value": 373.7083,
           "unit": "USD",
           "period": "P28D"
         },
         "revenue": {
-          "value": 345.76,
+          "value": 348.75,
           "unit": "USD",
           "period": "P28D"
         },
         "active_subscriptions": {
-          "value": 118,
+          "value": 119,
           "unit": "#",
           "period": "P0D"
         },
@@ -123,7 +123,7 @@
           "period": "P28D"
         },
         "arr": {
-          "value": 4448.62,
+          "value": 4484.5,
           "unit": "USD",
           "basis": "MRR × 12"
         },
@@ -133,9 +133,10 @@
       }
     },
     "campaigns": {
-      "status": "ok",
-      "attempted_at": "2026-12-14T15:15:16+00:00",
+      "status": "stale",
+      "attempted_at": "2026-12-14T16:15:37+00:00",
       "last_success_at": "2026-12-14T15:15:16+00:00",
+      "error": "TimeoutExpired",
       "data": {
         "weeks": [
           {
@@ -324,9 +325,10 @@
       }
     },
     "allowance": {
-      "status": "ok",
-      "attempted_at": "2026-12-14T15:15:16+00:00",
+      "status": "stale",
+      "attempted_at": "2026-12-14T16:15:37+00:00",
       "last_success_at": "2026-12-14T15:15:16+00:00",
+      "error": "AllowanceReadoutStale",
       "data": {
         "remaining_points": null,
         "used_percent": null,
